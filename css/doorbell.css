@@ -1,0 +1,20 @@
+a.gdt-link[data-doorbell-plate], .doorbell button {
+    display: block;
+    background: linear-gradient(165deg, #fff0b6, #dba353 80%, #bd8437);
+    border: 1px solid #895523;
+    border-radius: .45rem;
+    padding: .6rem .8rem;
+    color: #281803;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+[data-doorbell-plate] span { color: #281803; }
+.doorbell { display: grid; gap: .9rem; max-width: 32rem; margin: 1rem auto; padding: 1rem; }
+.doorbell input, .doorbell textarea { display: block; width: 100%; box-sizing: border-box; padding: .5rem; }
+.doorbell p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.doorbell .doorbell-announce { display: flex; align-items: flex-start; gap: .55rem; cursor: pointer; }
+.doorbell .doorbell-announce input { width: 1.2em; height: 1.2em; flex: none; margin: .15em 0; }
+[data-doorbell] strong::before { content: "● "; color: #999; }
+[data-doorbell="pending"] strong::before { color: #eca312; }
+[data-doorbell="answered"] strong::before { color: #23ae72; }

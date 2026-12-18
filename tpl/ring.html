@@ -1,0 +1,10 @@
+<form class="doorbell" method="post" action="%(action)s">
+    <h2>🔔 Giz &amp; Mira</h2>
+    <p>%(intro)s</p>
+    <input type="hidden" name="doorbell_token" value="%(token)s">
+    <label>%(name)s <input type="text" name="ring_name" maxlength="32" required></label>
+    <label>%(message)s <textarea name="ring_message" rows="4" maxlength="240" required></textarea></label>
+    <label class="doorbell-announce"><input type="checkbox" name="ring_public" value="%(consent)s" autocomplete="off"> %(announce)s</label>
+    <small>%(policy)s</small>
+    <button type="submit">%(submit)s</button>
+</form>
